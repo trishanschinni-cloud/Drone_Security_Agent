@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.venv/
+# Large demo and generated videos
+Drone_Security_Analyst_Demo.mp4
+outputs/*.mp4
+
+# Keep only the small sample input video
+data/videos/*
+!data/videos/security_test.mp4
+
+# Local database
+*.db

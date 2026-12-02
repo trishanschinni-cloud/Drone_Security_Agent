@@ -1,0 +1,10 @@
+streamlit
+ultralytics
+opencv-python
+numpy
+pandas
+onnxruntime
+imageio-ffmpeg
+transformers
+torch
+requests
