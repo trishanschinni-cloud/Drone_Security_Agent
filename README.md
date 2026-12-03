@@ -295,3 +295,43 @@ During the verified actual-video analysis, no HIGH priority person alert was det
 The Drone Security Analyst Agent demonstrates an AI-assisted security monitoring workflow that combines computer vision, object tracking, person-presence monitoring, database indexing, simulated telemetry, alert rules, and AI-generated recommendations.
 
 The prototype provides a foundation for further development of intelligent drone-based property monitoring. Its current outputs are intended for demonstration and decision support, with human verification required before security action.
+
+## Advanced AI Features
+
+### 1. Vision-Language Model (BLIP)
+- Uses Salesforce BLIP image captioning.
+- Generates natural-language descriptions of sampled video frames.
+- Records timestamps for each description.
+
+### 2. Video Context Manager
+- Stores frame descriptions in SQLite.
+- Retrieves descriptions chronologically.
+- Supports keyword-based searches.
+
+### 3. AI Video Summarization
+- Uses Ollama with Llama 3.2:1b.
+- Summarizes timestamped frame descriptions.
+
+### 4. Video Question Answering
+- Allows users to ask questions about analyzed video.
+- Uses saved frame descriptions as context.
+
+### 5. LangChain Security Agent
+- Built using LangChain and LangChain Ollama.
+- Includes tools for retrieving and searching video context.
+
+### 6. Database Scalability Test
+- Tests 100, 500, and 1,000 sample records.
+- Measures SQLite storage, retrieval, and search time.
+
+## Running the New Features
+
+Run these commands from the project root:
+
+```bash
+python -m src.test_vlm
+python -m src.test_context
+python -m src.video_summarizer
+python -m src.video_qa
+python -m src.security_agent
+python -m src.scalability_test

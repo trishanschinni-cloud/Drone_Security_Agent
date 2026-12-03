@@ -1,0 +1,22 @@
+[
+    {
+        "timestamp_seconds": 0.0,
+        "description": "a blue truck parked in a garage"
+    },
+    {
+        "timestamp_seconds": 5.0,
+        "description": "a blue truck parked in a lot"
+    },
+    {
+        "timestamp_seconds": 10.0,
+        "description": "a blue truck with a red tail and black wheels"
+    },
+    {
+        "timestamp_seconds": 15.0,
+        "description": "a blue truck parked in a parking lot"
+    },
+    {
+        "timestamp_seconds": 20.0,
+        "description": "a yellow truck with the words what you see on it"
+    }
+]

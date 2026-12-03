@@ -149,3 +149,44 @@ All five automated unit tests passed. Manual checks verified dashboard operation
 Actual video analysis did not generate a HIGH priority person alert during the verified test. This result is documented separately from the simulated demonstration alert.
 
 The prototype provides a foundation for further testing and development.
+
+## Additional AI Feature Tests
+
+### 1. BLIP Vision-Language Analysis
+Run:
+python -m src.test_vlm
+
+Expected: Timestamped frame descriptions are generated and saved to:
+outputs/vlm_frame_descriptions.json
+
+### 2. Context Manager
+Run:
+python -m src.test_context
+
+Expected: Frame descriptions are saved, retrieved, and searchable.
+
+### 3. Video Summarization
+Run:
+python -m src.video_summarizer
+
+Expected: Ollama generates a summary from sampled frame descriptions.
+
+### 4. Video Question Answering
+Run:
+python -m src.video_qa
+
+Expected: The system answers questions using saved video context.
+
+### 5. LangChain Security Agent
+Run:
+python -m src.security_agent
+
+Expected: The agent uses video-context retrieval tools to answer questions.
+
+### 6. Database Scalability Test
+Run:
+python -m src.scalability_test
+
+Expected: SQLite storage and retrieval are tested with 100, 500, and 1,000 sample records.
+
+Note: The scalability test measures database operations only. It does not measure real-time drone processing.

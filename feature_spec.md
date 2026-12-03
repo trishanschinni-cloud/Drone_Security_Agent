@@ -200,3 +200,21 @@ The actual video analysis did not produce a HIGH priority person alert during th
 The Drone Security Analyst Agent demonstrates a prototype workflow combining video processing, object detection, object tracking, simulated telemetry, frame indexing, event search, configurable alerts, and AI-generated recommendations.
 
 The system provides a foundation for future development into a more complete drone-assisted property security platform.
+
+## Implemented Advanced Features
+
+| Feature | Implementation |
+|---|---|
+| Frame descriptions | BLIP image captioning |
+| Context management | SQLite storage and keyword search |
+| Video summarization | Ollama Llama 3.2:1b |
+| Video question answering | Context-based LLM responses |
+| AI agent | LangChain with two retrieval tools |
+| Performance testing | SQLite tests with 100, 500, and 1,000 records |
+
+## Feature Limitations
+
+- Frame descriptions may contain errors.
+- Analysis uses sampled frames rather than every video frame.
+- Vehicle identity is not verified across frames.
+- Performance testing does not establish real-time drone scalability.

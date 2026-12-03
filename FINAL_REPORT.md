@@ -261,3 +261,42 @@ The Drone Security Analyst Agent demonstrates a prototype for AI-assisted securi
 It combines object detection, object tracking, person-presence monitoring, database indexing, event search, configurable alerts, and locally generated AI recommendations in an interactive dashboard.
 
 The prototype provides a foundation for a more advanced drone-assisted property security monitoring system.
+
+## Additional AI Capabilities Implemented
+
+### Vision-Language Analysis
+Integrated Salesforce BLIP image captioning to generate natural-language descriptions from sampled video frames.
+
+### Context Management
+Implemented SQLite-based storage, chronological retrieval, and keyword search for frame descriptions.
+
+### Video Summarization
+Integrated Ollama Llama 3.2:1b to summarize sampled frame descriptions.
+
+### Video Question Answering
+Implemented question answering using stored video context.
+
+### LangChain Agent
+Created a LangChain agent with two tools:
+- Retrieve complete video context.
+- Search video descriptions by keyword.
+
+### Database Performance Testing
+Tested SQLite operations using 100, 500, and 1,000 sample records.
+
+### Validation Results
+- Original unit tests: 5 passed.
+- BLIP frame analysis: 5 descriptions generated.
+- Context storage and retrieval: successful.
+- Video summarization: successful.
+- Video question answering: successful.
+- LangChain agent: successful.
+- Database scalability test: successful.
+
+### Limitations
+- BLIP descriptions may be inaccurate.
+- Only sampled video frames are analyzed.
+- AI summaries and answers depend on generated descriptions.
+- Vehicle identity across frames is not verified.
+- Scalability testing covers database operations, not live drone processing.
+- The system is a prototype and does not establish production-ready autonomous security monitoring.
