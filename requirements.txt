@@ -10,3 +10,4 @@ torch
 requests
 langchain
 langchain-ollama
+lap
